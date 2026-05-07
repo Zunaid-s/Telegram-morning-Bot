@@ -3,10 +3,11 @@ from telegram.ext import Application, CommandHandler, MessageHandler, filters, C
 import datetime
 import requests
 import logging
+import os
 
-TELEGRAM_BOT_TOKEN = "7787736851:AAHx3c1bG0U_xibmtOasaVdJQjIhOUyrkcw"
-WEATHER_API_KEY = "ddc55f13349c42408c692915251101"
-NEWS_API_KEY = "a40f200e2e54478284a2aacc19616e0a"
+TELEGRAM_BOT_TOKEN = os.environ["TELEGRAM_BOT_TOKEN"]
+WEATHER_API_KEY = os.environ["WEATHER_API_KEY"]
+NEWS_API_KEY = os.environ["NEWS_API_KEY"]
 
 CITY, COUNTRY, TIME = range(3)
 user_preferences = {}
